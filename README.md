@@ -1,8 +1,6 @@
 # Hangman
 
-A local, pass-and-play hangman game for Android. Two players share one phone: one sets a word
-or phrase (with an optional hint), then hands the phone over and the other guesses letters
-before the stick figure is finished.
+An easy bar game to play with the person sitting next to you. Classic hangman. No ads, no accounts, no saved data.
 
 Kotlin + Jetpack Compose. No network, no accounts, no saved history; settings stay on the device.
 
@@ -47,8 +45,3 @@ app/src/main/java/com/notthepolice64/hangman/
   settings/                          rulesets, wallpapers, SharedPreferences repository
   ui/                                theme/palette, background, menu, settings
 ```
-
-### Adding another game
-
-Implement `PassPlayGame` in a new package under `games/` and add it to `GameRegistry.games`.
-Once more than one game is registered, **New game** opens a game picker automatically.
