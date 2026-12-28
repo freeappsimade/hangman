@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.notthepolice64.hangman.SettingsInteractionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-12-28T21:54:26" hostname="runnervmee2he" time="2.562">
+  <properties/>
+  <testcase name="secretWordIsVisibleByDefault" classname="com.notthepolice64.hangman.SettingsInteractionTest" time="1.911"/>
+  <testcase name="tappingRulesetsSwitchesBetweenThem" classname="com.notthepolice64.hangman.SettingsInteractionTest" time="0.143"/>
+  <testcase name="blankNameStillSaves" classname="com.notthepolice64.hangman.SettingsInteractionTest" time="0.238"/>
+  <testcase name="editingACustomRulesetUpdatesIt" classname="com.notthepolice64.hangman.SettingsInteractionTest" time="0.142"/>
+  <testcase name="newRulesetWithDefaultsSavesAndBecomesActive" classname="com.notthepolice64.hangman.SettingsInteractionTest" time="0.127"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
